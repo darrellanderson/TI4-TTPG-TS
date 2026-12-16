@@ -348,6 +348,10 @@ export class CombatRoll {
       "card.legendary-planet:thunders-edge/dok-n-pics-salvage-yard",
     ]);
 
+    const isNekro: boolean =
+      this.self.faction !== undefined &&
+      this.self.faction.getNsid() === "faction:base/nekro";
+
     // Control tokens on cards take precedence over cards being near players.
     // Find all control tokens early, reuse when asked.
     const controlTokens: Array<GameObject> = [];
@@ -368,7 +372,7 @@ export class CombatRoll {
       if (nsid.startsWith("token.control:")) {
         controlTokens.push(obj);
       }
-      if (nsid === "token:thunders-edge/nekro.z") {
+      if (isNekro && nsid === "token:thunders-edge/nekro.z") {
         nekroZs.push(obj);
       }
       if (nsid.startsWith("sheet.faction:")) {
