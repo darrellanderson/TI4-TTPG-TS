@@ -86,6 +86,7 @@ import { RightClickMabanOmegaAlliance } from "../context-menu/commanders/maban-o
 import { RightClickMageonImplants } from "../context-menu/techs/mageon-implants/right-click-mageon-implants";
 import { RightClickMercenaryContract } from "../context-menu/action-cards/mercenary-contract/mercenary-contract";
 import { RightClickNanoForge } from "../context-menu/relics/nano-forge/right-click-nano-forge";
+import { RightClickNexusSovereignty } from "../context-menu/agendas/nexus-sovereignty/right-click-nexus-sovereignty";
 import { RightClickObsidianFirmament } from "../context-menu/obsidian-firmament/right-click-obsidian-firmament";
 import { RightClickPirateContract } from "../context-menu/action-cards/pirate-contract/pirate-contract";
 import { RightClickPirateFleet } from "../context-menu/action-cards/pirate-fleet/pirate-fleet";
@@ -99,7 +100,7 @@ import { RightClickSoAta } from "../context-menu/commanders/so-ata/right-click-s
 import { RightClickSoAtaAlliance } from "../context-menu/commanders/so-ata/right-click-so-ata-alliance";
 import { RightClickSpecOps2 } from "../context-menu/techs/infantry-2/right-click-spec-ops-2";
 import { RightClickStellarConverter } from "../context-menu/relics/stellar-converter/right-click-stellar-converter";
-import { RightClickTheCavalry } from "../context-menu/cards/the-cavalry/right-click-the-cavalry";
+import { RightClickTheCavalry } from "../context-menu/promissory-notes/the-cavalry/right-click-the-cavalry";
 import { RightClickThundersEdge } from "../context-menu/right-click-thunders-edge/right-click-thunders-edge";
 import { RunInjectScript } from "../lib/homebrew-lib/run-inject-script/run-inject-script";
 import { RSwapSplitCombine } from "./r-swap-split-combine";
@@ -145,7 +146,7 @@ import { RightClickYinAscendant } from "../context-menu/breakthroughs/yin-ascend
 
 // Twilight's Fall
 import { RightClickTFAbilitySplice } from "../context-menu/tf-splice/right-click-tf-ability";
-import { RightClickTFDragonFreed } from "../context-menu/cards/the-dragon-freed/the-dragon-freed";
+import { RightClickTFDragonFreed } from "../context-menu/tf-unit-upgrades/the-dragon-freed/the-dragon-freed";
 import { RightClickTFGenomeSplice } from "../context-menu/tf-splice/right-click-tf-genome";
 import { RightClickTFUnitUpgradeSplice } from "../context-menu/tf-splice/right-click-tf-unit-upgrade";
 
@@ -346,6 +347,7 @@ export function resetGlobalThisTI4(): TI4Class {
     new RightClickMageonImplants(),
     new RightClickMercenaryContract(),
     new RightClickNanoForge(),
+    new RightClickNexusSovereignty(),
     new RightClickObsidianFirmament(),
     new RightClickPirateContract(1),
     new RightClickPirateContract(2),

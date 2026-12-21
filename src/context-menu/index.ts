@@ -1,14 +1,15 @@
 // created from 'create-ts-index'
 
 export * from './action-cards';
+export * from './agendas';
 export * from './breakthroughs';
-export * from './cards';
 export * from './commanders';
 export * from './display-pds-adjacency';
 export * from './events';
 export * from './fracture';
 export * from './heroes';
 export * from './obsidian-firmament';
+export * from './promissory-notes';
 export * from './relics';
 export * from './report-remaining';
 export * from './right-click-agenda';
@@ -27,6 +28,7 @@ export * from './tf-abilities';
 export * from './tf-fetch-tokens';
 export * from './tf-paradigms';
 export * from './tf-splice';
+export * from './tf-unit-upgrades';
 export * from './toggle-action-phase-times';
 export * from './toggle-agenda';
 export * from './toggle-all-players-tech';
