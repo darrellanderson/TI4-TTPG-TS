@@ -3,6 +3,20 @@ import { PremadeMapType } from "./premade-map-type";
 export const PREMADE_MAPS_6P: Array<PremadeMapType> = [
   {
     playerCount: 6,
+    name: "NYC Day 1",
+    mapString:
+      "46 101 110 43 27 31 29 39 76 25 42 102 33 40 117 26 69 113 0 107 116 0 20 98 0 48 70 0 41 46 0 99 45 0 100 37",
+    author: "",
+  },
+  {
+    playerCount: 6,
+    name: "NYC Day 2",
+    mapString:
+      "49 70 27 117 76 19 24 66 107 115 32 99 77 97 42 98 116 100 0 25 102 0 77 78 0 40 26 0 72 46 0 64 39 0 104 67",
+    author: "",
+  },
+  {
+    playerCount: 6,
     name: "SCPT KC Intergalactical 1/3 (TE)",
     mapString:
       "25 66 115 102 99 116 114 50 34 19 40 20 37 77 27 78 26 101 0 29 79 0 68 62 0 69 65 0 49 113 0 76 97 0 43 100",

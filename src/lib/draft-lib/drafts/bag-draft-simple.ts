@@ -16,15 +16,15 @@ export class BagDraftSimple extends BagDraft {
       });
 
     const systemTier: SystemTier = new SystemTier();
-    const red: Array<System> = systems.filter((system: System): boolean => {
+    let red: Array<System> = systems.filter((system: System): boolean => {
       return systemTier.getTier(system) === "red";
     });
-    const blue: Array<System> = systems.filter((system: System): boolean => {
+    let blue: Array<System> = systems.filter((system: System): boolean => {
       return systemTier.getTier(system) !== "red";
     });
 
-    new Shuffle<System>().shuffle(red);
-    new Shuffle<System>().shuffle(blue);
+    red = new Shuffle<System>().shuffle(red);
+    blue = new Shuffle<System>().shuffle(blue);
 
     const result: Array<SliceTiles> = [];
 

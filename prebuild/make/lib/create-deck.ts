@@ -1,11 +1,8 @@
 import fs from "fs";
 import klawSync from "klaw-sync";
 
-import { CreateCardsheet } from "../../../node_modules/ttpg-darrell/build/cjs/lib-ext/create-assets/create-cardsheets/create-cardsheet";
-import {
-  CardsheetCardType,
-  CreateCardsheetParams,
-} from "../../../node_modules/ttpg-darrell/build/cjs/lib-ext/create-assets/create-cardsheets/create-cardsheet-params";
+import { CreateCardsheet } from "ttpg-darrell/ext";
+import { CardsheetCardType, CreateCardsheetParams } from "ttpg-darrell/ext";
 
 export class CreateDeck {
   private readonly _cardType: string;
@@ -47,7 +44,7 @@ export class CreateDeck {
   }
 
   getSourceToCards(
-    jsonFiles: Array<string>
+    jsonFiles: Array<string>,
   ): Map<string, Array<CardsheetCardType>> {
     const result: Map<string, Array<CardsheetCardType>> = new Map<
       string,
@@ -126,7 +123,7 @@ export class CreateDeck {
   getParams(
     cardType: string,
     source: string,
-    cards: Array<CardsheetCardType>
+    cards: Array<CardsheetCardType>,
   ): CreateCardsheetParams {
     const first: CardsheetCardType | undefined = cards[0];
     if (!first) {
@@ -201,7 +198,7 @@ export class CreateDeck {
       const params: CreateCardsheetParams = this.getParams(
         this._cardType,
         source,
-        cards
+        cards,
       );
       promises.push(this.createDeck(params));
     }
