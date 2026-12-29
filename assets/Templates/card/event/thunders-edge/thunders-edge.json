@@ -99,12 +99,12 @@
         "7": "card.event:thunders-edge/dangerous-wilds",
         "8": "card.event:thunders-edge/hidden-agenda",
         "9": "card.event:thunders-edge/mercenaries-for-hire",
-        "10": "card.event:thunders-edge/monuments-to-the-ages",
+        "10": "card.event:thunders-edge/monuments-to-the-ages|scorable-public",
         "11": "card.event:thunders-edge/rapid-mobilization",
         "12": "card.event:thunders-edge/stellar-atomics",
         "13": "card.event:thunders-edge/weird-wormholes",
         "14": "card.event:thunders-edge/wild-wild-galaxy",
-        "15": "card.event:thunders-edge/zealous-orthodoxy"
+        "15": "card.event:thunders-edge/zealous-orthodoxy|scorable-public"
     },
     "CardTags": {
         "0": [

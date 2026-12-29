@@ -68,7 +68,7 @@
         "0": "card.event:codex.liberation/age-of-commerce",
         "1": "card.event:codex.liberation/age-of-exploration",
         "2": "card.event:codex.liberation/minor-factions",
-        "3": "card.event:codex.liberation/total-war"
+        "3": "card.event:codex.liberation/total-war|scorable-public"
     },
     "CardTags": {
         "0": [
