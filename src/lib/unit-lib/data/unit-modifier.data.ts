@@ -47,6 +47,9 @@ add("base", FourthMoon);
 import { Fragile } from "./unit-modifiers/base/fragile";
 add("base", Fragile);
 
+import { JNSHylarim } from "./unit-modifiers/base/jns-hylarim";
+add("base", JNSHylarim);
+
 import { Matriarch } from "./unit-modifiers/base/matriarch";
 add("base", Matriarch);
 

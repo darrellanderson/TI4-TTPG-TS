@@ -11,6 +11,7 @@ export * from './fighter-prototype';
 export * from './fire-team';
 export * from './fourth-moon';
 export * from './fragile';
+export * from './jns-hylarim';
 export * from './matriarch';
 export * from './mirror-computing';
 export * from './morale-boost';
