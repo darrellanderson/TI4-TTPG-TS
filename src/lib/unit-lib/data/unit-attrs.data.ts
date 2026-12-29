@@ -202,7 +202,7 @@ export const SOURCE_TO_UNIT_ATTRS_DATA: Record<
       name: "J.N.S. Hylarim", // Jol-Nar
       unit: "flagship",
       nsidName: "jns-hylarim",
-      spaceCombat: { dice: 2, hit: 6, crit: 9, critCount: 2 },
+      spaceCombat: { dice: 2, hit: 6 },
     },
     {
       name: "Loncara Ssodu", // Xxcha

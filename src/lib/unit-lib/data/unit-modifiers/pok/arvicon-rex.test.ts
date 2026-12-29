@@ -33,7 +33,7 @@ it("arvicon-rex", () => {
   expect(combatRoll.getUnitModifierNames()).toEqual(["Arvicon Rex"]);
   expect(
     combatRoll.self.unitAttrsSet.get("flagship")?.getSpaceCombat()?.getHit()
-  ).toBe(5);
+  ).toBe(3);
 
   // Add opponent's token to fleet pool.
   new MockGameObject({
@@ -55,5 +55,5 @@ it("arvicon-rex", () => {
   expect(combatRoll.getUnitModifierNames()).toEqual(["Arvicon Rex"]);
   expect(
     combatRoll.self.unitAttrsSet.get("flagship")?.getSpaceCombat()?.getHit()
-  ).toBe(3);
+  ).toBe(5);
 });
