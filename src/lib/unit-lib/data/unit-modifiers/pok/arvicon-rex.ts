@@ -23,20 +23,16 @@ export const ArviconRex: UnitModifierSchemaType = {
       commandTokenCounter.getPlayerSlotToCommandTokenCounts();
     const commandTokenCounts: CommandTokenCounts | undefined =
       playerSlotToCommandTokenCounts.get(combatRoll.self.playerSlot);
-    if (commandTokenCounts) {
-      const fleetTokens: Array<GameObject> = commandTokenCounts.fleet;
-      for (const fleetToken of fleetTokens) {
-        if (
-          fleetToken.getOwningPlayerSlot() === combatRoll.opponent.playerSlot
-        ) {
-          const combatAttrs: CombatAttrs | undefined =
-            combatRoll.self.unitAttrsSet
-              .getOrThrow("flagship")
-              .getSpaceCombatOrThrow();
-          combatAttrs.addHit(2);
-        }
-        break;
-      }
+    const fleetTokens: Array<GameObject> = commandTokenCounts?.fleet ?? [];
+    const hasOpponentToken: boolean = fleetTokens.some(
+      (fleetToken) =>
+        fleetToken.getOwningPlayerSlot() === combatRoll.opponent.playerSlot,
+    );
+    if (!hasOpponentToken) {
+      const combatAttrs: CombatAttrs | undefined = combatRoll.self.unitAttrsSet
+        .getOrThrow("flagship")
+        .getSpaceCombatOrThrow();
+      combatAttrs.addHit(2);
     }
   },
 };
