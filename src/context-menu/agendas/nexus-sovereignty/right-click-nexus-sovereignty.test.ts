@@ -13,7 +13,7 @@ it("constructor/init", () => {
 
 it("custom action", () => {
   const token: GameObject = MockGameObject.simple(GAMMA_WORMHOLE_TOKEN_NSID);
-  const container: Container = new MockContainer({ items: [token] });
+  const container: Container = new MockContainer({ templateMetadata: "container:pok/exploration", items: [token] });
 
   expect(container.getItems()).toContain(token);
 

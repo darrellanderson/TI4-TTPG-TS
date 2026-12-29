@@ -4,7 +4,7 @@ import {
   Player,
   Vector,
 } from "@tabletop-playground/api";
-import { AbstractRightClickCard, Find } from "ttpg-darrell";
+import { AbstractRightClickCard, Find, NSID } from "ttpg-darrell";
 
 export const ACTION_FETCH_GAMMA_WORMHOLE: string = "*Fetch Gamma Wormhole Token";
 
@@ -29,16 +29,18 @@ export class RightClickNexusSovereignty extends AbstractRightClickCard {
 
   fetchGammaWormholeToken(pos: Vector): void {
     const find: Find = new Find();
-    const gammaWormholeToken: GameObject | undefined = find.findGameObject(
-      GAMMA_WORMHOLE_TOKEN_NSID
+    const container: Container | undefined = find.findContainer(
+      "container:pok/exploration"
     );
-    if (gammaWormholeToken) {
-      const container: Container | undefined = gammaWormholeToken.getContainer();
-      if (container) {
+    if (container) {
+      const gammaWormholeToken: GameObject | undefined = container
+        .getItems()
+        .find((item) => NSID.get(item) === GAMMA_WORMHOLE_TOKEN_NSID);
+      if (gammaWormholeToken) {
         container.take(gammaWormholeToken, pos);
+        gammaWormholeToken.setPosition(pos);
+        gammaWormholeToken.snapToGround();
       }
-      gammaWormholeToken.setPosition(pos);
-      gammaWormholeToken.snapToGround();
     }
   }
 }
