@@ -20,16 +20,17 @@ export const CmorranNorr: UnitModifierSchemaType = {
   },
   apply: (combatRoll: CombatRoll): void => {
     for (const unitAttrs of combatRoll.self.unitAttrsSet.getAll()) {
-      if (unitAttrs.isShip() && unitAttrs.getUnit() !== "flagship") {
-        const spaceCombat: CombatAttrs | undefined = unitAttrs.getSpaceCombat();
-        if (spaceCombat) {
-          spaceCombat.addHit(1);
-        }
-        const groundCombat: CombatAttrs | undefined =
-          unitAttrs.getGroundCombat();
-        if (groundCombat) {
-          groundCombat.addHit(1);
-        }
+      if (unitAttrs.getUnit() === "flagship") {
+        continue;
+      }
+      const spaceCombat: CombatAttrs | undefined = unitAttrs.getSpaceCombat();
+      if (spaceCombat) {
+        spaceCombat.addHit(1);
+      }
+      const groundCombat: CombatAttrs | undefined =
+        unitAttrs.getGroundCombat();
+      if (groundCombat) {
+        groundCombat.addHit(1);
       }
     }
   },
