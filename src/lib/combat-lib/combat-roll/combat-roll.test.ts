@@ -1523,6 +1523,9 @@ it("nekro z", () => {
     "Naalu",
   );
 
+  const nekro: Faction =
+    globalThis.TI4.factionRegistry.getByNsidNameOrThrow("nekro");
+
   MockGameObject.simple("tile/system:base/37");
   MockGameObject.simple("unit:base/flagship", { owningPlayerSlot: 2 });
   MockGameObject.simple("unit:base/fighter", { owningPlayerSlot: 2 });
@@ -1531,6 +1534,7 @@ it("nekro z", () => {
     hex: "<0,0,0>",
     activatingPlayerSlot: 1,
     rollingPlayerSlot: 2,
+    overrideSelfFaction: nekro,
   });
   expect(combatRoll.self.hasUnit("flagship")).toBe(true);
   expect(combatRoll.getUnitModifierNames()).toEqual(["Matriarch"]);

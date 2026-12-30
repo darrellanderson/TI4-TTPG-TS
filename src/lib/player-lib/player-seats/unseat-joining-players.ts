@@ -49,14 +49,7 @@ export class UnseatJoiningPlayers implements IGlobal {
     const cardHolderSeats: Set<PlayerSlot> = this._getAllCardHolderSeats();
     const playerSlot: PlayerSlot = player.getSlot();
     if (cardHolderSeats.has(playerSlot)) {
-      console.log(
-        `_maybeUnseatPlayer: player ${playerSlot} ("${player.getName()}") is in a cardholder seat`,
-      );
       this._unseatPlayer(player);
-    } else {
-      console.log(
-        `_maybeUnseatPlayer: player ${playerSlot} ("${player.getName()}") is not in a cardholder seat`,
-      );
     }
   }
 
@@ -70,9 +63,6 @@ export class UnseatJoiningPlayers implements IGlobal {
       return;
     }
 
-    console.log(
-      `Unseating player from old seat ${oldSeat} to new seat ${newSeat}`,
-    );
     player.switchSlot(newSeat);
 
     // Make sure the switch worked (otherwise compeating unseats this frame can fail)
@@ -93,7 +83,6 @@ export class UnseatJoiningPlayers implements IGlobal {
       .map((playerSeatType: PlayerSeatType): PlayerSlot => {
         return playerSeatType.playerSlot;
       });
-    console.log(`Cardholder seats: ${cardHolderSeatsArray.join(", ")}`);
     return new Set(cardHolderSeatsArray);
   }
 
