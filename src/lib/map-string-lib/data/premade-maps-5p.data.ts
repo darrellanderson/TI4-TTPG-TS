@@ -3,6 +3,57 @@ import { PremadeMapType } from "./premade-map-type";
 export const PREMADE_MAPS_5P: Array<PremadeMapType> = [
   {
     playerCount: 5,
+    name: "New Horizons",
+    mapString:
+      "{112} 114 35 76 65 31 101 64 38 102 72 110 40 68 39 69 75 26 78 0 28 46 0 111 79 0 41 47 99 37 42 0 25 29 0 117 74",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, NoLanes, Balanced, Moderate",
+    comments:
+      "Control Everra to control the southern systems. Control the southern systems to control Mecatol Rex. Control Mecatol to control the galaxy. Rich, equal slices. No trade goods to compensate for factions with one less adjacent player.",
+  },
+  {
+    playerCount: 5,
+    name: "Brahma",
+    mapString:
+      "35 50 75 101 70 111 116 100 110 115 63 40 29 79 34 98 64 78 0 25 37 0 39 48 0 36 109 113 27 49 0 26 42 0 76 102",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, NoLanes, Balanced, Moderate",
+    comments:
+      "Each faction has access to powerful systems where a sixth player might otherwise go. Factions with limited access are compensated in other ways. Keep an eye on who is claiming what systems in the distant reaches of space.",
+  },
+  {
+    playerCount: 5,
+    name: "Fire & Ice",
+    mapString:
+      "32 30 31 111 71 116 26 72 76 99 69 49 66 39 37 47 108 35 0 45 25 0 79 77 0 64 74 67 29 68 0 40 117 0 102 34",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, NoLanes, Tiered, Moderate",
+    comments:
+      "The fires of Hope's End are a warm contrast from the cold, calculating politics of the galaxy's capitol planet.",
+  },
+  {
+    playerCount: 5,
+    name: "Rising Kingdoms",
+    mapString:
+      "105 50 110 101 35 111 29 115 30 100 76 40 75 39 34 98 64 49 0 25 69 0 102 48 0 117 72 113 108 45 0 26 42 0 73 79",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, NoLanes, Tiered, Moderate",
+    comments:
+      "Each empire has roughly equal access to both each other and their distant claimed lands. No system is as far as it seems.",
+  },
+  {
+    playerCount: 5,
+    name: "Warp Mines",
+    mapString:
+      "109 116 64 72 34 47 33 46 26 27 28 77 102 78 110 31 39 69 0 97 73 0 104 79 0 76 44 29 117 25 0 45 30 0 37 40",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, NoLanes, Tiered, Moderate",
+    comments:
+      "The expanse is guarded by asteroids. Although the southern systems command political power, it is nearby systems which hold the resources which will be key to victory.",
+  },
+
+  {
+    playerCount: 5,
     name: "Ankara (The_AV8R) [5p PoK]",
     mapString:
       "77 23 68 85A0 46 41 37 31 76 48 40 88A0 65 87A0 34 64 38 28 0 62 42 0 79 21 0 32 83A0 86A0 84A0 39 0 71 24 0 63 80",

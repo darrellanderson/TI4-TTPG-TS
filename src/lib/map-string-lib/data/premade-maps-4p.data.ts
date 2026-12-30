@@ -3,6 +3,27 @@ import { PremadeMapType } from "./premade-map-type";
 export const PREMADE_MAPS_4P: Array<PremadeMapType> = [
   {
     playerCount: 4,
+    name: "Dark Galaxy",
+    mapString:
+      "46 72 99 31 35 65 64 110 28 59 107 26 42 69 22 79 48 76 45 109 113 49 0 39 116 111 0 40 100 41 25 0 73 115 102 0",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, Balanced, Moderate",
+    comments:
+      "The vulnerability of Tempesta is a metaphor for the vulnerability of the galaxy. Will it break your way?",
+  },
+  {
+    playerCount: 4,
+    name: "The Legend of Tempesta",
+    mapString:
+      "46 72 99 31 35 65 64 110 28 59 107 26 42 69 22 79 48 76 45 109 113 49 0 39 116 111 0 40 100 41 25 0 73 115 102 0",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, Balanced, Moderate",
+    comments:
+      "Gravity drives are often the key to initiating key battles, which in turn draws the respect of the custodians. Unfortunately, the myth of a planet on the edge of the galaxy which produces a rare fuel is not just a legend.",
+  },
+
+  {
+    playerCount: 4,
     name: "Red vs Blue (TE)",
     mapString:
       "85A3 99 31 121 68 100 110 87A3 40 24 39 124 116 123 97 102 41 88A3 86A3 84 75 0 62 111 0 115 119 122 120 113 0 109 46 0 76 83 901B0 902B0 903B0 904B0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 905B0 906B0 900B0",

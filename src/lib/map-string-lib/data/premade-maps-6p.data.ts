@@ -3,6 +3,47 @@ import { PremadeMapType } from "./premade-map-type";
 export const PREMADE_MAPS_6P: Array<PremadeMapType> = [
   {
     playerCount: 6,
+    name: "Crow's Nest",
+    mapString:
+      "48 110 63 69 40 35 38 111 47 44 30 39 72 75 77 115 78 113 0 36 79 0 37 64 0 29 117 0 116 76 0 66 102 0 32 74",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, Tiered, Rich",
+    comments:
+      "All but two factions must contend with a logistical nightmare if they plan on securing an interstellar empire which includes Mecatol Rex. Some home systems are safe and secluded while others face down intimidating wormholes.",
+  },
+  {
+    playerCount: 6,
+    name: "Star of Nebulon",
+    mapString:
+      "105 68 66 27 49 47 29 75 97 111 37 31 69 28 30 115 35 42 0 113 109 0 48 39 0 67 64 0 79 34 0 40 76 0 77 26",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, Tiered, Rich",
+    comments:
+      "Powerful systems are clustered around the crown jewel of the galaxy. Be careful that you do not neglect the safety of your first worlds while you reach for more lucrative conquests.",
+  },
+  {
+    playerCount: 6,
+    name: "Bleeding Darkness",
+    mapString:
+      "35 71 114 38 30 48 50 68 37 69 110 98 29 76 107 109 64 117 0 74 39 0 41 34 0 40 46 0 24 79 0 42 106 0 63 77",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, Tiered, Moderate",
+    comments:
+      "No two slices are alike. Emptiness cuts and pushes some factions together, while others enjoy relative safety from their neighbors. How will you push your advantage?",
+  },
+  {
+    playerCount: 6,
+    name: "Swords & Spies",
+    mapString:
+      "77 36 50 35 64 46 108 67 34 110 106 48 79 78 76 37 75 99 0 111 40 0 26 97 0 116 62 0 100 49 0 39 74 0 45 102",
+    author: "@MarkusDaBrave",
+    attributes: "PoK, TE, Tiered, Moderate",
+    comments:
+      "Only two factions will enjoy a defensible perimeter. All others will find that the best defense is a good offense.",
+  },
+
+  {
+    playerCount: 6,
     name: "NYC Day 1",
     mapString:
       "46 101 110 43 27 31 29 39 76 25 42 102 33 40 117 26 69 113 0 107 116 0 20 98 0 48 70 0 41 46 0 99 45 0 100 37",
