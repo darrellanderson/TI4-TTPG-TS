@@ -29,7 +29,7 @@ export const CmorranNorr: UnitModifierSchemaType = {
       }
       const groundCombat: CombatAttrs | undefined =
         unitAttrs.getGroundCombat();
-      if (groundCombat) {
+      if (unitAttrs.isShip() && groundCombat) {
         groundCombat.addHit(1);
       }
     }

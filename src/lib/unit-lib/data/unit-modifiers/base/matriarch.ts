@@ -39,6 +39,7 @@ export const Matriarch: UnitModifierSchemaType = {
               crit: spaceCombat.getCrit(),
             },
             isGround: true,
+            isShip: true,
           },
           fighterCount,
         );
